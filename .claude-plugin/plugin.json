@@ -1,0 +1,10 @@
+{
+    "name":  "promptsync",
+    "description":  "Sync one single source-of-truth rules file (PROMPT_RULES.md) across CLAUDE.md, AGENTS.md, .cursorrules, Copilot, and Antigravity with backups and diffs.",
+    "version":  "1.0.0",
+    "author":  {
+                   "name":  "AliMalekian"
+               },
+    "repository":  "https://github.com/AliMalekian/promptsync-cli",
+    "skills":  "./skills"
+}

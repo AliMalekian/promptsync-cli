@@ -1,0 +1,13 @@
+{
+    "name":  "promptsync",
+    "displayName":  "PromptSync",
+    "description":  "Sync one single source-of-truth rules file (PROMPT_RULES.md) across CLAUDE.md, AGENTS.md, .cursorrules, Copilot, and Antigravity with backups and diffs.",
+    "version":  "1.0.0",
+    "logo":  "assets/logo.png",
+    "repository":  "https://github.com/AliMalekian/promptsync-cli",
+    "suggestedPrompts":  [
+                             "Initialize PROMPT_RULES.md in this project",
+                             "Check if CLAUDE.md and AGENTS.md are in sync",
+                             "Sync PROMPT_RULES.md across all AI coding agents"
+                         ]
+}
